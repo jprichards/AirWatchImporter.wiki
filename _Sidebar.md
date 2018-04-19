@@ -1,0 +1,10 @@
+**Input Variables:**
+ * [[munki_repo_path]]
+ * [[force_import]]
+ * [[airwatch_url]]
+ * [[airwatch_groupid]]
+ * [[api_token]]
+ * [[api_username]]
+ * [[api_password]]
+ * [[smart_group_name]]
+ * [[push_mode]]
